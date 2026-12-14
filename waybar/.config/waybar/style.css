@@ -98,6 +98,7 @@ window#waybar {
 #mpd,
 #language,
 #keyboard-state,
+#custom-capslock,
 #mpris {
     background-color: @base;
     border: 1px solid @surface1;
@@ -113,12 +114,13 @@ window#waybar {
 #memory { color: @mauve; }
 #disk { color: @peach; }
 #backlight { color: @yellow; }
-#network { color: @teal; }
+#network { color: @teal; padding: 4px 19px 4px 12px; } /* wifi glyph sits ~3.5px right of center in the font */
 #pulseaudio { color: @pink; }
 #temperature { color: @teal; }
 #idle_inhibitor { color: @yellow; }
 #language { color: @teal; }
 #mpris { color: @green; }
+#custom-capslock { color: @base; background-color: @yellow; font-weight: bold; }
 
 #battery.charging, #battery.plugged {
     background-color: @green;

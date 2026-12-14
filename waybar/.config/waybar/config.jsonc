@@ -13,6 +13,7 @@
     //     "hyprland/window"
     // ],
     "modules-right": [
+        "custom/capslock",
         "mpris",
         "pulseaudio",
         "network",
@@ -36,6 +37,13 @@
     //         "default": ""
     //     }
     // },
+    "custom/capslock": {
+        "exec": "~/.config/waybar/scripts/capslock.sh",
+        "return-type": "json",
+        "interval": 2,   // fallback; the Caps Lock bind in hyprland.lua refreshes it instantly
+        "signal": 8,
+        "format": "{}"
+    },
     "keyboard-state": {
         "numlock": true,
         "capslock": true,
@@ -196,7 +204,8 @@
                 ""
             ]
         },
-        "on-click": "pavucontrol",
+        "on-click": "pkill -x wiremix || kitty --class wiremix -e wiremix",
+        "on-click-right": "pavucontrol",
         "scroll-step": 5
     },
     "custom/media": {
